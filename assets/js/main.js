@@ -70,6 +70,10 @@
       const t = TEXTOS[novo][el.dataset.i18nAlt];
       if (t != null) el.alt = t;
     });
+    document.querySelectorAll("[data-i18n-title]").forEach(function (el) {
+      const t = TEXTOS[novo][el.dataset.i18nTitle];
+      if (t != null) el.title = t;
+    });
     document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
       const t = TEXTOS[novo][el.dataset.i18nAria];
       if (t != null) el.setAttribute("aria-label", t);
