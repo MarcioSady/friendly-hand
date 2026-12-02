@@ -66,6 +66,17 @@
       const t = TEXTOS[novo][el.dataset.i18n];
       if (t != null) el.innerHTML = t;
     });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+      const t = TEXTOS[novo][el.dataset.i18nAlt];
+      if (t != null) el.alt = t;
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      const t = TEXTOS[novo][el.dataset.i18nAria];
+      if (t != null) el.setAttribute("aria-label", t);
+    });
+    document.querySelectorAll(".carrossel__pontos button").forEach(function (b, i) {
+      b.setAttribute("aria-label", TEXTOS[novo]["carrossel.ir"] + " " + (i + 1));
+    });
     document.querySelectorAll(".idioma button").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.lang === novo));
     });
@@ -130,6 +141,64 @@
   document.querySelectorAll(".idioma button").forEach(function (b) {
     b.addEventListener("click", function () { aplicarIdioma(b.dataset.lang); });
   });
+
+  // Carrossel do topo: troca sozinho a cada 7 segundos (pausa com o mouse em cima)
+  (function () {
+    const car = document.querySelector(".carrossel");
+    if (!car) return;
+    const trilho = car.querySelector(".carrossel__trilho");
+    const slides = car.querySelectorAll(".carrossel__slide");
+    const pontos = car.querySelector(".carrossel__pontos");
+    let atual = 0, timer = null;
+
+    slides.forEach(function (_, i) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.addEventListener("click", function () { ir(i); reiniciar(); });
+      pontos.appendChild(b);
+    });
+
+    function ir(i) {
+      atual = (i + slides.length) % slides.length;
+      trilho.style.transform = "translateX(-" + (atual * 100) + "%)";
+      slides.forEach(function (s, k) {
+        const ativo = k === atual;
+        s.setAttribute("aria-hidden", String(!ativo));
+        s.querySelectorAll("a, button").forEach(function (el) { el.tabIndex = ativo ? 0 : -1; });
+      });
+      pontos.querySelectorAll("button").forEach(function (b, k) {
+        b.setAttribute("aria-current", String(k === atual));
+      });
+    }
+    function iniciar() {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      parar();
+      timer = setInterval(function () { ir(atual + 1); }, 7000);
+    }
+    function parar() { clearInterval(timer); timer = null; }
+    function reiniciar() { iniciar(); }
+
+    car.querySelector(".carrossel__seta--ant").addEventListener("click", function () { ir(atual - 1); reiniciar(); });
+    car.querySelector(".carrossel__seta--prox").addEventListener("click", function () { ir(atual + 1); reiniciar(); });
+    car.addEventListener("mouseenter", parar);
+    car.addEventListener("mouseleave", iniciar);
+    car.addEventListener("focusin", parar);
+    car.addEventListener("focusout", iniciar);
+
+    // Arrastar com o dedo no celular
+    let x0 = null;
+    car.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; parar(); }, { passive: true });
+    car.addEventListener("touchend", function (e) {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) ir(atual + (dx < 0 ? 1 : -1));
+      x0 = null;
+      iniciar();
+    });
+
+    ir(0);
+    iniciar();
+  })();
 
   document.getElementById("ano").textContent = new Date().getFullYear();
   aplicarIdioma(idiomaInicial());
