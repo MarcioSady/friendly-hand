@@ -5,6 +5,42 @@
 // Os mais recentes devem ficar em cima. "destaque" e "data" são opcionais.
 const CONTEUDOS = [
   {
+    imagem: "assets/img/voluntarios-medicos.jpg",
+    data: { pt: "Viagens 2027: março, junho e setembro", en: "2027 trips: March, June and September" },
+    destaque: { pt: "Oportunidade para médicos", en: "Opportunity for doctors" },
+    titulo: {
+      pt: "Médicos voluntários no Barco Mão Amiga I",
+      en: "Volunteer doctors on the Mão Amiga I boat"
+    },
+    texto: {
+      pt: "Nas próximas viagens do Barco Mão Amiga I pelos rios da Amazônia, queremos levar atendimento médico às comunidades ribeirinhas. Se você é médico, venha com a gente: você pode ser um voluntário! Juntos, levando saúde e esperança aos ribeirinhos.",
+      en: "On the next trips of the Mão Amiga I boat along the Amazon rivers, we want to bring medical care to riverside communities. If you are a doctor, come with us: you can be a volunteer! Together, bringing health and hope to riverside families."
+    },
+    botao: {
+      pt: "Quero ser voluntário",
+      en: "I want to volunteer",
+      link: "mailto:maoaniga2003@gmail.com?subject=M%C3%A9dico%20volunt%C3%A1rio%20-%20Viagens%202027"
+    }
+  },
+  {
+    imagem: "assets/img/voluntarios-dentistas.jpg",
+    data: { pt: "Viagens 2027: março, junho e setembro", en: "2027 trips: March, June and September" },
+    destaque: { pt: "Oportunidade para dentistas", en: "Opportunity for dentists" },
+    titulo: {
+      pt: "Dentistas voluntários no Barco Mão Amiga I",
+      en: "Volunteer dentists on the Mão Amiga I boat"
+    },
+    texto: {
+      pt: "Nas próximas viagens do Barco Mão Amiga I, queremos cuidar também do sorriso das famílias ribeirinhas da Amazônia. Se você é dentista, venha com a gente: você pode ser um voluntário! Juntos, levando saúde e esperança aos ribeirinhos.",
+      en: "On the next trips of the Mão Amiga I boat, we also want to care for the smiles of riverside families in the Amazon. If you are a dentist, come with us: you can be a volunteer! Together, bringing health and hope to riverside families."
+    },
+    botao: {
+      pt: "Quero ser voluntário",
+      en: "I want to volunteer",
+      link: "mailto:maoaniga2003@gmail.com?subject=Dentista%20volunt%C3%A1rio%20-%20Viagens%202027"
+    }
+  },
+  {
     imagem: "assets/img/campanha-filtro.jpg",
     data: { pt: "Campanha ativa", en: "Active campaign" },
     destaque: { pt: "US$29 por filtro", en: "US$29 per filter" },
