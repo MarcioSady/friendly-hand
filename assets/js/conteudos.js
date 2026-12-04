@@ -5,7 +5,7 @@
 // Os mais recentes devem ficar em cima. "destaque" e "data" são opcionais.
 const CONTEUDOS = [
   {
-    imagem: "assets/img/voluntarios-medicos.jpg",
+    imagem: "assets/img/voluntarios-medicos.jpg?v=2026-12-04",
     data: { pt: "Viagens 2027: março, junho e setembro", en: "2027 trips: March, June and September" },
     destaque: { pt: "Oportunidade para médicos", en: "Opportunity for doctors" },
     titulo: {
@@ -19,11 +19,11 @@ const CONTEUDOS = [
     botao: {
       pt: "Quero ser voluntário",
       en: "I want to volunteer",
-      link: "mailto:maoaniga2003@gmail.com?subject=M%C3%A9dico%20volunt%C3%A1rio%20-%20Viagens%202027"
+      link: "mailto:maoamiga2003@gmail.com?subject=M%C3%A9dico%20volunt%C3%A1rio%20-%20Viagens%202027"
     }
   },
   {
-    imagem: "assets/img/voluntarios-dentistas.jpg",
+    imagem: "assets/img/voluntarios-dentistas.jpg?v=2026-12-04",
     data: { pt: "Viagens 2027: março, junho e setembro", en: "2027 trips: March, June and September" },
     destaque: { pt: "Oportunidade para dentistas", en: "Opportunity for dentists" },
     titulo: {
@@ -37,7 +37,7 @@ const CONTEUDOS = [
     botao: {
       pt: "Quero ser voluntário",
       en: "I want to volunteer",
-      link: "mailto:maoaniga2003@gmail.com?subject=Dentista%20volunt%C3%A1rio%20-%20Viagens%202027"
+      link: "mailto:maoamiga2003@gmail.com?subject=Dentista%20volunt%C3%A1rio%20-%20Viagens%202027"
     }
   },
   {
