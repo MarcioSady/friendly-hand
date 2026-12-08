@@ -2,8 +2,24 @@
 // Para adicionar um conteúdo novo:
 //   1. Coloque a imagem em assets/img/
 //   2. Copie um dos blocos abaixo, cole no TOPO da lista e troque os textos.
-// Os mais recentes devem ficar em cima. "destaque" e "data" são opcionais.
+// Os mais recentes devem ficar em cima. "destaque", "data", "video" e "botao" são opcionais.
+// "video": { arquivo: "assets/video/....mp4", capa: "assets/img/....jpg" } mostra um vídeo no cartão.
 const CONTEUDOS = [
+  {
+    imagem: "assets/img/campanha-agua.jpg",
+    video: { arquivo: "assets/video/campanha-agua.mp4", capa: "assets/img/campanha-agua-capa.jpg" },
+    data: { pt: "Campanha ativa", en: "Active campaign" },
+    destaque: { pt: "Água potável para os ribeirinhos", en: "Clean water for riverside families" },
+    titulo: {
+      pt: "A luta da Mão Amiga agora é de Pescadores de Vida!",
+      en: "Mão Amiga's fight is now for Fishers of Life!"
+    },
+    texto: {
+      pt: "Nossas ONGs estão unidas para conseguir água potável para os ribeirinhos nesta dificuldade da seca. \"Porque eu estava com sede, e me destes de beber\" (Mateus 25:35). Junte-se a nós nesta missão: vamos levar água, saúde e esperança para as famílias ribeirinhas da Amazônia.",
+      en: "Our NGOs have joined forces to bring clean drinking water to riverside families during this hard drought. \"For I was thirsty and you gave me drink\" (Matthew 25:35). Join us in this mission: let's bring water, health and hope to the riverside families of the Amazon."
+    },
+    botao: { pt: "Doe com amor", en: "Give with love", link: "#doe" }
+  },
   {
     imagem: "assets/img/voluntarios-medicos.jpg?v=2026-12-04",
     data: { pt: "Viagens 2027: março, junho e setembro", en: "2027 trips: March, June and September" },

@@ -242,6 +242,7 @@ p { margin: 0 0 1em; }
   padding: .3em .9em; border-radius: 999px; margin-bottom: .8em;
 }
 .campanha__corpo p { color: var(--texto-suave); }
+.campanha__video { width: 100%; aspect-ratio: 576/608; border-radius: 10px; background: #000; margin: 4px 0 20px; }
 .campanha__corpo .btn { margin-top: auto; align-self: flex-start; }
 
 /* Doe */

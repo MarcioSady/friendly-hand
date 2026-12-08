@@ -46,6 +46,17 @@
       corpo.querySelector("h3").textContent = traduzir(c.titulo);
       corpo.querySelector(".campanha__texto").textContent = traduzir(c.texto);
 
+      if (c.video) {
+        const v = document.createElement("video");
+        v.className = "campanha__video";
+        v.controls = true;
+        v.preload = "none";
+        v.playsInline = true;
+        v.src = traduzir(c.video.arquivo);
+        if (c.video.capa) v.poster = traduzir(c.video.capa);
+        corpo.appendChild(v);
+      }
+
       if (c.botao) {
         const a = document.createElement("a");
         a.className = "btn btn--ouro";
