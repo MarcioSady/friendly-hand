@@ -6,6 +6,10 @@ const TEXTOS = {
     "nav.africa": "Guiné-Bissau",
     "nav.amazonia": "Amazônia",
     "nav.campanhas": "Campanhas",
+    "nav.galeria": "Galeria",
+    "galeria.titulo": "Galeria de fotos e vídeos do projeto em Buminé",
+    "galeria.texto": "Veja o dia a dia das crianças da nossa escola em Guiné-Bissau, em mais de 150 fotos e quase 30 vídeos.",
+    "galeria.botao": "Abrir a galeria ↗",
     "nav.doe": "Doe agora",
 
     "hero.selo": "Organização Internacional Sem Fins Lucrativos",
@@ -117,6 +121,10 @@ const TEXTOS = {
     "nav.africa": "Guinea-Bissau",
     "nav.amazonia": "Amazon",
     "nav.campanhas": "Campaigns",
+    "nav.galeria": "Gallery",
+    "galeria.titulo": "Photo and video gallery of the Buminé project",
+    "galeria.texto": "See the daily life of the children at our school in Guinea-Bissau, in more than 150 photos and nearly 30 videos.",
+    "galeria.botao": "Open the gallery ↗",
     "nav.doe": "Donate now",
 
     "hero.selo": "International Non-Profit Organization",

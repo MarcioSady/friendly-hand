@@ -180,6 +180,21 @@ p { margin: 0 0 1em; }
 
 /* Cartões */
 .duas-colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.faixa-galeria {
+  display: flex; align-items: center; gap: 20px; margin: -10px 0 40px; padding: 20px 26px;
+  border-radius: var(--raio); text-decoration: none; color: #fff;
+  background: linear-gradient(110deg, var(--azul) 0%, var(--azul-escuro) 100%); box-shadow: var(--sombra);
+  transition: transform .2s;
+}
+.faixa-galeria:hover { transform: translateY(-2px); }
+.faixa-galeria__icone { font-size: 2rem; flex: none; }
+.faixa-galeria__texto { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.faixa-galeria__texto strong { font-size: 1.15rem; }
+.faixa-galeria__texto span { color: rgba(255,255,255,.85); font-size: .95rem; }
+.faixa-galeria .btn { flex: none; }
+@media (max-width: 700px) {
+  .faixa-galeria { flex-direction: column; align-items: flex-start; text-align: left; }
+}
 .cartao { background: #fff; border-radius: var(--raio); overflow: hidden; box-shadow: var(--sombra); display: flex; flex-direction: column; }
 .cartao img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
 .cartao__corpo { padding: 26px 28px 30px; }
