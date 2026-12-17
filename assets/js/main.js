@@ -117,6 +117,15 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && !lightbox.hidden) fecharLightbox();
   });
+  // Imagens fixas que ampliam ao clicar (ex.: carta de agradecimento)
+  document.querySelectorAll("[data-ampliar]").forEach(function (btn) {
+    const img = btn.querySelector("img");
+    const abrir = function () { abrirLightbox(img.src, img.alt); };
+    btn.addEventListener("click", abrir);
+    const bloco = btn.parentElement;
+    const alvo = bloco && bloco.querySelector("[data-ampliar-alvo]");
+    if (alvo) alvo.addEventListener("click", abrir);
+  });
 
   // Copiar chave PIX / Zelle
   const aviso = document.getElementById("aviso");

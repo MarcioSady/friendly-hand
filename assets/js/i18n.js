@@ -33,6 +33,7 @@ const TEXTOS = {
     "africa.midias.botao": "Quero apadrinhar",
     "africa.midias.reel": "Reels no Instagram",
     "africa.midias.instagram": "Ver no Instagram",
+    "africa.midias.galeria": "Ver galeria de fotos e vídeos",
 
     "carta.saudacao": "Querido amigo e amiga,",
     "carta.p1": "Há mais de duas décadas, a Friendly Hand – Mão Amiga tem trabalhado para levar esperança, educação, saúde e amor às populações mais necessitadas da África e da Amazônia.",
@@ -95,6 +96,13 @@ const TEXTOS = {
     "doe.notaZelle": "Para doações dos Estados Unidos.",
     "doe.copiado": "Copiado!",
 
+    "gratidao.etiqueta": "Nossa gratidão",
+    "gratidao.titulo": "Obrigado por caminhar conosco!",
+    "gratidao.texto": "Graças à generosidade de pessoas como você, levamos assistência, esperança e dignidade a muitas famílias que precisam de ajuda. Leia a carta de agradecimento do Pastor Silvino Radke, presidente do Instituto Mão Amiga, a todos os colaboradores.",
+    "gratidao.botao": "Ler a carta",
+    "gratidao.ver": "Ampliar a carta de agradecimento",
+    "gratidao.alt": "Carta de agradecimento do Instituto Mão Amiga, assinada pelo Pastor Silvino Radke",
+
     "verso.texto": "“Quem se compadece do pobre empresta ao Senhor, que lhe retribuirá o seu benefício.”",
     "verso.ref": "Provérbios 19:17",
 
@@ -133,6 +141,7 @@ const TEXTOS = {
     "africa.midias.botao": "Sponsor a child",
     "africa.midias.reel": "Instagram reel",
     "africa.midias.instagram": "View on Instagram",
+    "africa.midias.galeria": "See photo and video gallery",
 
     "carta.saudacao": "Dear friend,",
     "carta.p1": "For more than two decades, Friendly Hand – Mão Amiga has been working to bring hope, education, healthcare, and love to needy communities in Africa and the Amazon.",
@@ -194,6 +203,13 @@ const TEXTOS = {
     "doe.notaPix": "For donations from Brazil.",
     "doe.notaZelle": "For donations from the United States.",
     "doe.copiado": "Copied!",
+
+    "gratidao.etiqueta": "Our gratitude",
+    "gratidao.titulo": "Thank you for walking with us!",
+    "gratidao.texto": "Thanks to the generosity of people like you, we bring assistance, hope and dignity to many families in need. Read the thank-you letter from Pastor Silvino Radke, president of Instituto Mão Amiga, to all our supporters (in Portuguese).",
+    "gratidao.botao": "Read the letter",
+    "gratidao.ver": "Enlarge the thank-you letter",
+    "gratidao.alt": "Thank-you letter from Instituto Mão Amiga, signed by Pastor Silvino Radke",
 
     "verso.texto": "“Whoever is kind to the poor lends to the Lord, and He will reward them for what they have done.”",
     "verso.ref": "Proverbs 19:17",
